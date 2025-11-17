@@ -22,64 +22,13 @@ Everything is implemented without a database, using in-memory lists for simplici
 - No database required.
 - InMemoryStudentRepository stores students using a List<Student>.
 
-## How to Run the Project
-- 1. Open the solution in Visual Studio
+## How to run
 
-File → Open → Project/Solution → StudentAPI.sln
-
-- 2. Build the Project
-Build → Rebuild Solution
-
-- 3. Run 
-Press F5 or Ctrl + F5
-
-- 4. Open Swagger UI
-Use the URL from the debug console (example):
-https://localhost:7181/swagger
-
-Swagger will display all API endpoints.
-
-API Endpoints
-GET /api/Students
-
-Retrieve all students.
-
-Response Example:
-[
-  {
-    "id": "b1cbb1ad-62b5-4ed1-bc48-bcebf06ddf3f",
-    "firstName": "Alice",
-    "lastName": "Brown",
-    "age": 20
-  }
-]
-
-POST /api/Students
-
-Add a new student.
-
-Request Body:
-{
-  "firstName": "John",
-  "lastName": "Doe",
-  "age": 21
-}
-
-Response:
-
-Returns the created student with assigned Id.
-
-PUT /api/Students/{id}
-
-Update an existing student.
-
-Request Body:
-{
-  "firstName": "UpdatedName",
-  "lastName": "UpdatedLast",
-  "age": 22
-}
-
-DELETE /api/Students/{id}
-
-Delete a student by ID.
+1. Open the solution `StudentAPI.sln` in Visual Studio.
+2. Build: `Build -> Rebuild Solution`.
+3. Run (F5) — Visual Studio will open a browser with the correct `https://localhost:<port>/swagger` URL.
+4. Open Swagger UI at `https://localhost:<port>/swagger` and test:
+   - `GET /api/Students`
+   - `POST /api/Students`
+   - `PUT /api/Students/{id}`
+   - `DELETE /api/Students/{id}`
