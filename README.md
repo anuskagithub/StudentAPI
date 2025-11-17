@@ -1,4 +1,4 @@
-### Student Management API (CQRS + Mediator + In-Memory Storage)
+# Student Management API (CQRS + Mediator + In-Memory Storage)
 
 A simple ASP.NET Core Web API implementing CQRS, a custom Mediator pattern, and in-memory data storage to manage student records.
 This project supports:
